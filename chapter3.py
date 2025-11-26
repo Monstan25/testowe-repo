@@ -1,0 +1,5 @@
+
+
+intro= "Halo"
+
+adios="Bye"
