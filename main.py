@@ -19,3 +19,7 @@ c=1
 #cls - czyszczenie
 
 #git commit-m 'wiadomosc' - wykonanie commita z wiadomoscia
+
+# git log --oneline  -- informacje o commitach
+
+x=1000
